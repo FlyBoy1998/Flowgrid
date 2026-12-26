@@ -41,6 +41,10 @@ const GlobalStyles = createGlobalStyle`
     --decoration-lavender: #D5C5FF;
     --decoration-blue: #D5DEFF;
     --decoration-opacity: 0.65;
+
+    --nav-link-hover-bg: #e9e1ff;
+    --nav-link-active-bg: #EDE6FF;
+    --nav-link-active-color: #6533CC;
 }
 
 html {
@@ -54,6 +58,26 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-body);
+}
+
+.navlink {
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: var(--rounded-md);
+    font-weight: 700;
+    transition: all 0.25s ease-out;
+    color: var(--color-text-primary);
+
+    &:hover,
+    &:active {
+        background-color: var(--nav-link-hover-bg);
+        color: var(--nav-link-active-color);
+    }
+}
+
+.navlink-active {
+    background-color: var(--nav-link-active-bg);
+    color: var(--nav-link-active-color);
 }
 `;
 
