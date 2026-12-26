@@ -1,0 +1,59 @@
+import { createGlobalStyle } from "styled-components";
+
+const GlobalStyles = createGlobalStyle`
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-primary: #6533CC;
+    --color-primary-hover: #5131BB;
+    --color-accent: #4D7BEE;
+    --color-background: #F9F8FF;
+    --color-surface: #FFFFFF;
+    --color-surface-secondary: #F5F3FC;
+    --color-border: #E8E6F0;
+    --color-text-primary: #080A29;
+    --color-text-secondary: #57566A;
+    --color-text-muted: #89889B;
+    --color-succes: #2FB47A;
+    --color-info: #329BEA;
+    --color-warning: #F5C43B;
+    --color-danger: #E05252;
+    --color-pink: #E94D9B;
+
+    --font-heading: 'Plus Jakarta Sans', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    --rounded-sm: 6px;
+    --rounded-md: 10px;
+    --rounded-lg: 16px;
+
+    --shadow-sm: 0 1px 2px rgba(8, 10, 41, 0.05);
+    --shadow-md: 0 4px 12px rgba(8, 10, 41, 0.08);
+    --shadow-lg: 0 8px 24px rgba(8, 10, 41, 0.12);
+
+    --decoration-purple: #E3D5FF;
+    --decoration-lavender: #D5C5FF;
+    --decoration-blue: #D5DEFF;
+    --decoration-opacity: 0.65;
+}
+
+html {
+    scrollbar-gutter: stable;
+}
+
+body {
+    font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-body);
+}
+`;
+
+export default GlobalStyles;
