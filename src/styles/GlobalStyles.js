@@ -20,6 +20,7 @@ const GlobalStyles = createGlobalStyle`
     --color-text-primary: #080A29;
     --color-text-secondary: #57566A;
     --color-text-muted: #89889B;
+    --color-text-white: #f8f8f8;
     --color-succes: #2FB47A;
     --color-info: #329BEA;
     --color-warning: #F5C43B;
@@ -54,6 +55,13 @@ html {
 body {
     font-family: var(--font-body);
     background-color: var(--color-background);
+}
+
+#root {
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    padding: 0 8rem;
 }
 
 h1, h2, h3, h4, h5, h6 {
