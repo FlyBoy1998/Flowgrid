@@ -43,7 +43,7 @@ const GlobalStyles = createGlobalStyle`
     --decoration-opacity: 0.65;
 
     --nav-link-hover-bg: #e9e1ff;
-    --nav-link-active-bg: #EDE6FF;
+    --nav-link-active-bg: #e9e1fc;
     --nav-link-active-color: #6533CC;
 }
 
@@ -78,6 +78,23 @@ h1, h2, h3, h4, h5, h6 {
 .navlink-active {
     background-color: var(--nav-link-active-bg);
     color: var(--nav-link-active-color);
+}
+
+.login {
+    text-decoration: none;
+    padding: 1rem;
+    border: 2px solid var(--color-border);
+    border-radius: var(--rounded-md);
+    transition: background-color 0.25s ease-out;
+
+    &:link,
+    &:visited {
+        color: var(--color-text-primary);
+    }
+
+    &:hover {
+        background-color: var(--nav-link-hover-bg);
+    }
 }
 `;
 
