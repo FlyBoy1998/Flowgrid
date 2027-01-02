@@ -26,9 +26,9 @@ export const authApi = createApi({
     }),
 
     login: builder.mutation({
-      queryFn: async () => {
+      queryFn: async (data) => {
         try {
-          const response = await login();
+          const response = await login(data);
 
           return { data: response };
         } catch (error) {
