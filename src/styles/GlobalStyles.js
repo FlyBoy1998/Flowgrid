@@ -61,13 +61,6 @@ h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-body);
 }
 
-.root-layout {
-    padding: 0 8rem;
-    min-height: 100vh;
-    display: grid;
-    grid-template-rows: auto 1fr;
-}
-
 .workspace-layout {
     display: grid;
     grid-template-columns: 10rem 1fr;
